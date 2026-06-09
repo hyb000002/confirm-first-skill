@@ -1,0 +1,8 @@
+{
+  "name": "confirm-first-skill",
+  "description": "Answer-first, execute-after-confirmation workflow skill for Claude Code. Prevents unwanted file modifications by requiring user confirmation before tool execution.",
+  "author": {
+    "name": "hyb"
+  },
+  "license": "MIT"
+}
